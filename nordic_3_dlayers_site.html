@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic3DLayers</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, #0ea5e9, #6366f1);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+    .card button {
+      background: #0ea5e9;
+      border: none;
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .card button:hover {
+      background: #0284c7;
+    }
+    footer {
+      background: #222;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nordic3DLayers</h1>
+    <nav>
+      <a href="#produkter">Produkter</a>
+      <a href="#om-oss">Om oss</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <section id="produkter">
+    <h2>Våre Produkter</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Lampeskjerm">
+        <h3>Lampeskjerm</h3>
+        <p>Unike 3D-printede lampeskjermer i nordisk stil.</p>
+        <button>Kjøp / Bestill</button>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Batteriholder">
+        <h3>Batteriholder</h3>
+        <p>Praktiske holdere til Makita, Bosch og Ryobi batterier.</p>
+        <button>Kjøp / Bestill</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="om-oss">
+    <h2>Om oss</h2>
+    <p style="max-width:700px; margin:auto; text-align:center; font-size:1.1rem;">
+      Nordic3DLayers startet som en hobby innen 3D-printing og har vokst til et lite designstudio.
+      Vi lager både estetiske interiørprodukter og funksjonelle løsninger til verkstedet – alltid med et snev av nordisk minimalisme.
+    </p>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <p style="text-align:center; font-size:1.1rem;">
+      Har du spørsmål eller ønsker du å bestille? <br>
+      Send oss en e-post: <a href="mailto:kontakt@nordic3dlayers.no">kontakt@nordic3dlayers.no</a> <br>
+      Eller bestill via Vipps: #123456
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Nordic3DLayers – Laget med ❤️ og 3D-printer</p>
+  </footer>
+</body>
+</html>
